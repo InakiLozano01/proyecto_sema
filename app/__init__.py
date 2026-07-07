@@ -1,0 +1,2 @@
+"""Aplicación Proyecto SEMA."""
+
